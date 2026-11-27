@@ -59,6 +59,7 @@ export default function App() {
     const next = !dark;
     setDark(next);
     document.documentElement.dataset.theme = next ? 'dark' : 'light';
+    document.querySelector('meta[name="theme-color"]').content = next ? '#111112' : '#f8f1df';
     try { localStorage.setItem('personal-site-theme', next ? 'dark' : 'light'); } catch { /* Storage may be disabled. */ }
   }
 

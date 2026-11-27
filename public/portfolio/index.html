@@ -4,14 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Jason Yu's portfolio — work experience and projects in embedded systems, firmware, software, and hardware." />
-    <meta name="theme-color" content="#21221f" />
+    <meta name="theme-color" content="#111112" />
     <title>Jason's Website</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=jy" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=bordeaux" />
     <script>
       try {
         const saved = localStorage.getItem('personal-site-theme');
         document.documentElement.dataset.theme = saved === 'light' ? 'light' : 'dark';
       } catch { document.documentElement.dataset.theme = 'dark'; }
+      document.querySelector('meta[name="theme-color"]').content = document.documentElement.dataset.theme === 'light' ? '#f8f1df' : '#111112';
     </script>
     <link rel="stylesheet" href="/assets/app.css" />
     <script type="module" src="/assets/app.js"></script>
