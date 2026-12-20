@@ -1,13 +1,22 @@
 // Portfolio content. Rebuild after making changes.
 export const workExperience = [
   {
+    id: 'molex-embedded-software-part-time',
+    role: 'Embedded Software Engineer Intern (Part-Time)',
+    company: 'Molex',
+    companyUrl: 'https://www.molex.com/',
+    dates: 'Dec. 2026 – Present',
+    current: true,
+    skills: [],
+    highlights: [],
+  },
+  {
     id: 'marathon-process-controls',
     role: 'Process Controls & Automation Engineering Intern',
     company: 'Marathon Petroleum Corporation',
     companyUrl: 'https://www.marathonpetroleum.com/',
     location: 'San Antonio, TX',
-    dates: 'Sept. 2026 – Present',
-    current: true,
+    dates: 'Sept. 2026 – Dec. 2026',
     skills: ['PLC', 'Allen-Bradley PLCs', 'Ladder Logic', 'Function Block Diagram', 'SCADA', 'AVEVA System Platform', 'HMI', 'Crimson', 'P&ID', 'I/O Testing', 'Shell Scripting'],
     highlights: [
       'Designing and testing PLC/SCADA control systems using ladder logic programming in Studio5000, HMI screens in Crimson 3.1 & 3.2, and I/O testing to support industrial automation and plant equipment upgrades',
@@ -22,8 +31,7 @@ export const workExperience = [
     role: 'AWS Application Developer (Part-Time)',
     company: 'Cal Poly Cybersecurity Institute',
     location: 'San Luis Obispo, CA',
-    dates: 'Apr. 2026 – Present',
-    current: true,
+    dates: 'Apr. 2026 – Dec. 2026',
     skills: ['AWS', 'React'],
     highlights: [
       'Architected AWS backend and React frontend for the Cal Poly CalSEA projects',

@@ -2,9 +2,9 @@
 export const profile = {
   name: 'Jason Yu',
   bio: 'I’m a Computer Engineering senior at Cal Poly San Luis Obispo, working across embedded systems, firmware, software and hardware.',
-  current: 'Currently a Process Controls & Automation Engineering Intern at Marathon Petroleum Corporation',
-  currentCompany: 'Marathon Petroleum Corporation',
-  currentCompanyUrl: 'https://www.marathonpetroleum.com/',
+  current: 'Currently an Embedded Software Engineer Intern (Part-Time) at Molex',
+  currentCompany: 'Molex',
+  currentCompanyUrl: 'https://www.molex.com/',
   portfolioUrl: '/portfolio/',
   portfolioTitle: 'Portfolio',
   portfolioDescription: 'Work experience, projects & things I’ve built.',
