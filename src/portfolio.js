@@ -2,7 +2,7 @@
 export const workExperience = [
   {
     id: 'molex-embedded-software-part-time',
-    role: 'Embedded Software Engineer Intern (Part-Time)',
+    role: 'Hardware & Embedded Software Engineering Intern (Part-Time)',
     company: 'Molex',
     companyUrl: 'https://www.molex.com/',
     dates: 'Dec. 2026 – Present',

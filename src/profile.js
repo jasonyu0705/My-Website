@@ -2,7 +2,7 @@
 export const profile = {
   name: 'Jason Yu',
   bio: 'I’m a Computer Engineering senior at Cal Poly San Luis Obispo, working across embedded systems, firmware, software and hardware.',
-  current: 'Currently an Embedded Software Engineer Intern (Part-Time) at Molex',
+  current: 'Currently a Hardware & Embedded Software Engineering Intern (Part-Time) at Molex',
   currentCompany: 'Molex',
   currentCompanyUrl: 'https://www.molex.com/',
   portfolioUrl: '/portfolio/',
